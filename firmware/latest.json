@@ -1,4 +1,4 @@
 {
   "esp32": null,
-  "esp32c6": null
+  "esp32c6": "0.0.0-dev.469-a05045a"
 }

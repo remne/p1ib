@@ -3,5 +3,16 @@
     "esp32": null,
     "esp32c6": null
   },
-  "firmwares": []
+  "firmwares": [
+    {
+      "version": "0.0.0-dev.469-a05045a",
+      "target": "esp32c6",
+      "build_date": "20261212",
+      "status": "Development",
+      "changelog": "- .<br/>",
+      "bin": "firmware/p1ib-esp32c6-0.0.0-dev.469-a05045a.bin",
+      "size": 1952048,
+      "sha256": "119e301eecd21daef69d3625a768f3bb19b99689f475ed0c873966676fcac4cd"
+    }
+  ]
 }
