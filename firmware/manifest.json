@@ -13,6 +13,16 @@
       "bin": "firmware/p1ib-esp32c6-0.0.0-dev.469-a05045a.bin",
       "size": 1952048,
       "sha256": "119e301eecd21daef69d3625a768f3bb19b99689f475ed0c873966676fcac4cd"
+    },
+    {
+      "version": "0.0.0-dev.476-4758aa3",
+      "target": "esp32c6",
+      "build_date": "20261212",
+      "status": "Development",
+      "changelog": "- .<br/>",
+      "bin": "firmware/p1ib-esp32c6-0.0.0-dev.476-4758aa3.bin",
+      "size": 1953920,
+      "sha256": "14f927eb84937bfec992e317ee4be8ac4ea14dd9bdfba1be0cccd36c2cc78955"
     }
   ]
 }
